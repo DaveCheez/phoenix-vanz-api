@@ -1,1 +1,1 @@
-Django API for phoenuix Vanz Nust front end
+Django API for Phoenix Vanz Nuxt front end
